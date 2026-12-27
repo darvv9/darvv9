@@ -14,6 +14,9 @@ Appit is a social platform for generating, editing, remixing and sharing applica
 
 Appit's production source is proprietary; the case studies describe decisions and public features without exposing private code or data.
 
+### Selected demo
+[ClearSlot — appointment booking](https://github.com/darvv9/clearslot-booking-demo): AI-assisted portfolio prototype with a TypeScript API, SQLite, reservation conflict handling and integration tests. Fictional data, not a client project.
+
 ### Technical focus
 React · Next.js · TypeScript · Tailwind CSS · Supabase · PostgreSQL · Capacitor · Vercel · Git · LLM integrations
 
